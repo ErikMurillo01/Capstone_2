@@ -20,4 +20,4 @@ Both territories reached their highest monthly sales in October 2025.
 
 Project walkthrough
 
-Video link: Add after recording
+Video link: Coming Soon
